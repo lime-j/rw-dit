@@ -1,0 +1,24 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+._*
+
+# Data, checkpoints, and run outputs
+data/
+checkpoints/
+release_ckpts/
+work_dirs/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+!external/**/*.pt

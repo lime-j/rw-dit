@@ -1,0 +1,17 @@
+numpy
+scipy
+pillow
+einops
+timm>=1.0.0
+torchdiffeq
+diffusers>=0.30.0
+transformers>=4.40.0
+accelerate
+datasets
+huggingface_hub
+tensorboard
+imageio
+psutil
+requests
+mmcv==1.6.1
+setuptools<74

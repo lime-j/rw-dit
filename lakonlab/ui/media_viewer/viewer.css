@@ -1,0 +1,135 @@
+/* ---------- layout / thumbnails ---------- */
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  padding:1rem;
+}
+
+/* will be “auto-fill” by default or 2-col when forced */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+  gap:1rem;
+}
+
+.item img,
+.item video{
+  width:100%;
+  height:auto;
+  border:1px solid #ccc;
+  box-sizing:border-box;
+  cursor:pointer;
+}
+
+.prompt{
+  width:100%;
+  height:120px;
+  margin-top:6px;
+  overflow:auto;
+  resize:vertical;
+  box-sizing:border-box;
+}
+
+/* ---------- light-box ---------- */
+#overlay{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.9);
+  z-index:9999;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  overflow:auto;
+  overscroll-behavior:contain;   /* stop background scrolling */
+}
+
+#overlay.scrollY{              /* vertical overflow when zoomed */
+  justify-content:flex-start;
+}
+
+#overlay img{
+  max-width:90vw;
+  max-height:90vh;
+  cursor:zoom-in;
+}
+
+#overlay img.zoomed{
+  max-width:none;
+  max-height:none;
+  cursor:zoom-out;
+}
+
+#overlay video{
+  max-width:90vw;
+  max-height:90vh;
+  cursor:default;              /* videos don’t zoom */
+}
+
+#caption{
+  color:#fff;
+  margin:1rem auto 0 auto;
+  text-align:center;
+  font-size:1rem;
+  padding:0 1rem;
+  max-width:90vw;
+}
+
+/* ---------- pagination (multi-file) ---------- */
+#pagination{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:0.5rem;
+  margin-bottom:1rem;
+  padding:0.5rem 1rem;
+  background:#f5f5f5;
+  border-radius:4px;
+}
+
+#pagination a{
+  padding:0.4rem 0.6rem;
+  text-decoration:none;
+  color:#333;
+  background:#fff;
+  border:1px solid #ccc;
+  border-radius:4px;
+  font-size:1rem;
+}
+
+#pagination a:hover{
+  background:#e0e0e0;
+}
+
+#pagination span{
+  color:#666;
+}
+
+#pagination span.disabled,
+#pagination a.disabled{
+  padding:0.4rem 0.6rem;
+  color:#bbb;
+  font-size:1rem;
+  pointer-events:none;
+  background:#f5f5f5;
+  border-color:#ddd;
+}
+
+#pagination input[type="number"]{
+  width:4rem;
+  padding:0.3rem 0.4rem;
+  text-align:center;
+  border:1px solid #ccc;
+  border-radius:4px;
+  font-size:0.9rem;
+}
+
+#pagination input[type="number"]::-webkit-inner-spin-button,
+#pagination input[type="number"]::-webkit-outer-spin-button{
+  -webkit-appearance:none;
+  margin:0;
+}
+
+#pagination input[type="number"]{
+  -moz-appearance:textfield;
+}

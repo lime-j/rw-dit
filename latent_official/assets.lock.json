@@ -1,0 +1,8 @@
+{
+  "sd_vae_repo": "stabilityai/sd-vae-ft-ema",
+  "sd_vae_weights": "32db726da04f06c1b6b14c0043ce115cc87a501482945c5add89a40d838fcb46",
+  "sd_vae_config": "92d3dfb746fca211a2c9e019e285f8597412211728dce3c5bcf4eda0f2d62e7e",
+  "va_vae_repo": "hustvl/vavae-imagenet256-f16d32-dinov2",
+  "va_vae_weights": "2088e07378d26047e7bfcbae669feb5d4eab37276f23621db3eebdacc7d82b6b",
+  "va_vae_stats": "fb96ba21f7f423ae9b0d1e732b0eac16d386f0653bf21608df682138c2fa5ee7"
+}
